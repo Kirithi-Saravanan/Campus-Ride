@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next_build/
 /out/
 
 # production
@@ -23,6 +24,14 @@
 # misc
 .DS_Store
 *.pem
+
+# credentials and secrets
+*.key
+*.crt
+*.p12
+*.pfx
+*credentials*
+*secret*
 
 # debug
 npm-debug.log*
